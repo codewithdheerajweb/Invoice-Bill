@@ -1,0 +1,49 @@
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: rgba(128, 128, 128, 0.15);
+    font-family: 'Courier New', Courier, monospace;
+    border: 2px solid black;
+}
+
+th,
+td {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+th {
+    background-color: rgba(0, 128, 0, 0.75);
+    color: white;
+    font-size: 18px;
+    text-align: center;
+}
+
+#abc {
+    background-color: brown;
+    color: white;
+    font-family: Papyrus, fantasy;
+    text-align: center;
+}
+
+img {
+    vertical-align: middle;
+}
+
+.ab {
+    background-color: greenyellow;
+    color: black;
+    font-family: "Arial Black", Arial, sans-serif;
+}
+
+.bc {
+    background-color: greenyellow;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+#dc {
+    font-family: Papyrus, fantasy;
+    text-align: center;
+}
